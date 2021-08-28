@@ -4,7 +4,7 @@ Hello, I started with creation of the repository.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(220).png?raw=true)
 
-In this step the repository has been succesfully created.
+In this step the repository has been successfully created.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(221).png)
 
@@ -12,14 +12,12 @@ In this step, the repository is being displayed in the github desktop tool.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(222).png?raw=true)
  
-succesfully added the repository ICP1
+successfully added the repository ICP1
 
 https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(223).png?raw=true
 
-https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(224).png?raw=true
 
 
-https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(225).png?raw=true
 
 In this step, created a demo file.
 
@@ -40,7 +38,7 @@ So, successfully Demo.txt file has been pushed to the remote repository.
 https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(230).png?raw=true
 
 
-In this step, Jet brains site is being accesssed.
+In this step, Jet brains site is being acesssed.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(231).png?raw=true)
 
