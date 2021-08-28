@@ -44,6 +44,17 @@ In this step, Jet brains site is being accessed.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(231).png?raw=true)
 
+Jet brains account is successfully created.
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(232).png?raw=true)
 
 
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(235).png?raw=true)
+
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(236).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(237).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(238).png?raw=true)
 
