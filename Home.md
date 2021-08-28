@@ -64,7 +64,11 @@ Here, index.html file is pushed to the repository.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(246).png?raw=true)
 
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(246).png?raw=true)
+
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(242).png?raw=true)
+
+
 
 
 In this step, the changes made to the file are also reflected.
