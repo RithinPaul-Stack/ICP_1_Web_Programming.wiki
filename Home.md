@@ -21,8 +21,6 @@ successfully added the repository ICP1
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/raw/main/Wiki_documentation/Screenshot%20(225).png?raw=true)
 
 
-
-
 In this step, created a demo file.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(226).png?raw=true)
@@ -31,7 +29,7 @@ In this step, created a demo file.
 
 In this step, commit to main has been done.
 
-https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(228).png?raw=true
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(228).png?raw=true)
 
 Here, push to the origin branch.
 
@@ -39,10 +37,10 @@ Here, push to the origin branch.
 
 So, successfully Demo.txt file has been pushed to the remote repository.
 
-https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(230).png?raw=true
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(230).png?raw=true)
 
 
-In this step, Jet brains site is being acesssed.
+In this step, Jet brains site is being accessed.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(231).png?raw=true)
 
