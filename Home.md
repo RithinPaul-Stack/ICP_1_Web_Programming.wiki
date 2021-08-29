@@ -67,8 +67,12 @@ Here, index.html file is pushed to the repository.
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(242).png?raw=true)
 
 
-
-
 In this step, the changes made to the file are also reflected.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(245).png?raw=true)
+
+Here, a google repository has been forked.
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(246).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(247).png?raw=true)
