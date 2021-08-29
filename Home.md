@@ -73,6 +73,6 @@ In this step, the changes made to the file are also reflected.
 
 Here, a google repository has been forked.
 
-![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(246).png?raw=true)
-
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(247).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(248).png?raw=true)
