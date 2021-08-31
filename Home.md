@@ -66,10 +66,28 @@ Here, index.html file is pushed to the repository.
 
 ![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(242).png?raw=true)
 
+Here a local branch named 'branch1' has been created, changes have been made and created a pull request.
+ 
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(249).png?raw=true)
 
-In this step, the changes made to the file are also reflected.
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(250).png?raw=true)
 
-![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(245).png?raw=true)
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(251).png?raw=true)
+
+Here, pull request has been succesfully created.
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(252).png?raw=true)
+
+In this step, pull request has been merged and the index.html has been updated.
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(253).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(254).png?raw=true)
+
+So, here the code output is being displayed.
+
+![](https://github.com/RithinPaul-Stack/ICP_1_Web_Pogramming/blob/main/Wiki_documentation/Screenshot%20(255).png?raw=true)
+
 
 Here, a google repository has been forked.
 
